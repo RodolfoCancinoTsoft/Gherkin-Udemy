@@ -1,0 +1,10 @@
+{
+  "status": "success",
+  "message": "Pet created",
+  "data": {
+    "id": #number,
+    "name": "Tecoson",
+    "type": "Perrote",
+    "age": 20
+  }
+}
